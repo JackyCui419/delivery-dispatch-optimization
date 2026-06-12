@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.streamlit/secrets.toml
+.venv/
+venv/
+*.pyc
+*.pkl
+*.joblib
+*.cbm
+catboost_info/
+dataframe_train.csv
+dataframe_test.csv
+submission_*.csv
+classification_example.csv
+regression_example.csv
